@@ -31,16 +31,16 @@ For debate auto-qualification details, see CVFL Bylaw Article IV, "Section 8: De
 
 CVFL does not require specific judge training, though highly recommends reviewing the judge training recordings that are sent to registered judges the week of each tournament.
 
-## Previous Participation Alternate List
+## Conflicted Alternate List
 
-A.  Students who participated in a CVFL tournament earlier in the academic year may submit a request to the league to be added to an alternate list for an event they were conflicted from attending at a state quals tournament.
+A.  Students who participated in a CVFL tournament earlier in the academic year may submit a request to the league to be added to an alternate list for an event they were conflicted from attending at a state qualifier tournament.
       1. The intent of this rule is to give students with schedule conflicts a chance to take alternate spots if there are still spots available after all competing qualifiers and alternates have been exhausted.
       1. Students must have participated in a 'like' event at a CVFL tournament in the current academic year order to be eligible for this list.
-      1. Students on this list will always be ranked last in priority, after all entries that competed at the state qualifier.
+      1. Students on this list will always be ranked last in priority, after all entries that competed at the state qualifier tournament.
 A.  Logistical Details
-      1. The PPAL opens after the final non-qualifier CVFL tournament.
-      1. Entries on the PPAL are ordered first-come-first-serve.
-      1. PPAL requests close at the start of the associated qualifier tournament for those events.
+      1. The CAL opens after the final numeric CVFL tournament (eg. CVFL 6).
+      1. Entries on the CAL are ordered first-come-first-serve.
+      1. CAL requests close at the start of the associated qualifier tournament for those events.
 
 # Speech Events
 
@@ -53,9 +53,11 @@ A.  Students are limited to 2 entries in the speech qualifier, with the exceptio
 
 Speech rounds will be judged by 1 judge per preliminary round and 3 judges per final round.
 
-### Low-judge contingency exception
+### Low-judge contingency exceptions
 
 If insufficient judges are available to allocate 3 judges per paneled round, 1-judge rooms may be used. Events with fewest total entrants should be switched to 1-judge rooms before other events.
+
+If insufficient judges are available due to school conflicts (eg. a school has entries in all speech finals), the tournament director(s) may permit judges to judge their own school on a case-by-case basis. These exceptions should be verified individually, and confirmed in advance that the judge does not have any conflict with the students before starting the round.
 
 ## Preliminary Rounds
 
