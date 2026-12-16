@@ -1,7 +1,7 @@
 ---
 title: "CVFL Rules for State Tournament Qualification"
 author: Capitol Valley Forensic League
-date: November 9, 2026
+date: December 16, 2026
 geometry: margin=2cm
 output: pdf_document
 ---
